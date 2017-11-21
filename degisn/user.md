@@ -1,4 +1,4 @@
-[返回设计](../Design.md)
+[返回设计](Design.md)
 
 # 用户信息
 
@@ -19,4 +19,4 @@ $this->createTable('{{%user}}', [
 ], $tableOptions);
 ```
 
-[返回设计](../Design.md)
+[返回设计](Design.md)

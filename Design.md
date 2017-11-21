@@ -3,7 +3,7 @@
 ## 后台
 
 ### 数据库表
-1.    [user](./design/user.md)
+1.    [user](./user.md)
 
 ## 闪记
 
